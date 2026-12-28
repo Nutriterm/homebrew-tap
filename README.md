@@ -5,13 +5,13 @@
 **Terminal app**, on a Mac or Linux. Homebrew builds it from source.
 
 ```sh
-brew install nutriterm/tap/nutriterm
+brew tap nutriterm/tap && brew install nutriterm/tap/nutriterm
 ```
 
 **Desktop app**, on a Mac with Apple silicon.
 
 ```sh
-brew install --cask nutriterm/tap/nutriterm-app
+brew tap nutriterm/tap && brew install --cask nutriterm/tap/nutriterm-app
 ```
 
 Report problems in the [main project](https://github.com/Nutriterm/nutriterm/issues).
