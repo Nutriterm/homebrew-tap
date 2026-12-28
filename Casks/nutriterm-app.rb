@@ -1,6 +1,6 @@
 cask "nutriterm-app" do
-  version "1.0.0"
-  sha256 "38028f51f163847ab6ab37b616a23b0d282e00d7227a1be85c192cb38d7bf1b0"
+  version "1.0.1"
+  sha256 "ff4a65dafe64c5e0ded9ae3cc8c0263ef57fc1a72802fde0d3771f784093158d"
 
   url "https://github.com/Nutriterm/nutriterm/releases/download/v#{version}/Nutriterm-#{version}-macOS-arm64.zip"
   name "Nutriterm"

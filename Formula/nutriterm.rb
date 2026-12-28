@@ -1,8 +1,8 @@
 class Nutriterm < Formula
   desc "Offline nutrition tracker for the terminal"
   homepage "https://nutriterm.com/"
-  url "https://github.com/Nutriterm/nutriterm/releases/download/v1.0.0/nutriterm-1.0.0-source.tar.gz"
-  sha256 "b651a1395e397a82095fa3ec753201387ffa460c2c388d094b335aac8aaf01b1"
+  url "https://github.com/Nutriterm/nutriterm/releases/download/v1.0.1/nutriterm-1.0.1-source.tar.gz"
+  sha256 "c51ac2923bb538b0ea26b40b8cdfaa3a3b22fad1512ef7520350d0c8033c00a6"
   license "AGPL-3.0-only"
 
   livecheck do
